@@ -1,0 +1,29 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build & packaging outputs
+build/
+dist/
+instajection/
+.briefcase/
+logs/
+*.spec
+file_version_info.txt
+LICENSE.rtf
+
+# User data, downloads & portable settings
+downloads/
+Instajection_Data/
+portable.txt
+config.json
+secret.key
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
