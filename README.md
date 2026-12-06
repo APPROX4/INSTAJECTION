@@ -11,7 +11,7 @@
 </div>
 
 <p align="center">
-  <img src="logo/instajection.png" alt="INSTAJECTION" width="1800" />
+  <img src="logo/instajection.png" alt="INSTAJECTION" width="1000" />
 </p>
 
 ---
