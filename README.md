@@ -104,18 +104,6 @@ python main.py
 7. Files are saved to `downloads/<username>/images/` and `downloads/<username>/reels/`
 
 ---
-
-## Dependencies
-
-| Package | Purpose |
-|---------|---------|
-| `selenium` | Browser automation (Firefox WebDriver) |
-| `webdriver-manager` | Auto-downloads geckodriver |
-| `customtkinter` | Modern dark-themed GUI |
-| `requests` | HTTP downloads |
-| `cryptography` | Encrypted credential storage |
-
----
 ## Requirements
 
 - **Firefox browser** must be installed
